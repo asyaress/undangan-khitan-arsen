@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Meal illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f355a"/>
+      <stop offset="100%" stop-color="#1f8f82"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="230" cy="160" r="76" fill="#ffffff" opacity="0.09"/>
+  <circle cx="995" cy="640" r="102" fill="#ffffff" opacity="0.08"/>
+  <rect x="110" y="110" width="980" height="580" rx="42" fill="#fffdf8" opacity="0.96"/>
+  <rect x="170" y="170" width="860" height="92" rx="28" fill="#efb255" opacity="0.9"/>
+  <rect x="190" y="320" width="820" height="90" rx="28" fill="#e2f3f3"/>
+  <rect x="240" y="450" width="720" height="110" rx="34" fill="#fff6dd"/>
+  <path d="M180 646 C350 574 468 704 620 628 C760 562 920 692 1020 626" fill="none" stroke="#efb255" stroke-width="16" opacity="0.3" stroke-linecap="round"/>
+  <ellipse cx="300" cy="560" rx="90" ry="30" fill="#fff5cf"/><circle cx="270" cy="540" r="20" fill="#d58f53"/><circle cx="325" cy="540" r="18" fill="#86b77d"/><ellipse cx="900" cy="560" rx="90" ry="30" fill="#fff5cf"/><circle cx="870" cy="540" r="18" fill="#d58f53"/><circle cx="930" cy="540" r="18" fill="#86b77d"/>
+</svg>
