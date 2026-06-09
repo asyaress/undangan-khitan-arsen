@@ -88,8 +88,49 @@
         <section class="section-pad section-pad--tight-top">
             <div class="container px-4">
                 <div class="profile-card reveal">
-                    <div class="profile-card__media">
-                        <img src="images/arsen-portrait.svg" alt="Ilustrasi Arsen Khalif Raffi Pratama">
+                    <div class="profile-card__media profile-card__media--photo">
+                        <img src="WhatsApp%20Image%202026-06-03%20at%2007.04.13.jpeg" alt="Foto Arsen Khalif Raffi Pratama">
+                        <svg class="profile-card__ornament" viewBox="0 0 360 248" aria-hidden="true" focusable="false">
+                            <defs>
+                                <linearGradient id="profileOrnamentGold" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#f7d27a" />
+                                    <stop offset="100%" stop-color="#d8aa49" />
+                                </linearGradient>
+                                <linearGradient id="profileOrnamentTeal" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#36b4ae" />
+                                    <stop offset="100%" stop-color="#1e8d8c" />
+                                </linearGradient>
+                            </defs>
+                            <path class="profile-card__mihrab" d="M28 224V88c0-33 27-60 60-60h184c33 0 60 27 60 60v136" />
+                            <path class="profile-card__mihrab profile-card__mihrab--inner" d="M52 224V96c0-24 20-44 44-44h168c24 0 44 20 44 44v128" />
+                            <path class="profile-card__geo-line profile-card__geo-line--left" d="M38 74l18-18 18 18-18 18zM56 92v20" />
+                            <path class="profile-card__geo-line profile-card__geo-line--right" d="M286 74l18-18 18 18-18 18zM304 92v20" />
+                            <g class="profile-card__crescent">
+                                <circle cx="180" cy="27" r="11" />
+                                <circle cx="186" cy="23" r="11" />
+                            </g>
+                            <g class="profile-card__lantern profile-card__lantern--left">
+                                <path d="M74 18v18" />
+                                <path d="M61 39h26l-4 44H65z" />
+                                <path d="M66 39c2-8 14-8 16 0" />
+                                <path d="M70 83h8" />
+                                <path d="M72 49v24M78 49v24" />
+                            </g>
+                            <g class="profile-card__lantern profile-card__lantern--right">
+                                <path d="M286 18v18" />
+                                <path d="M273 39h26l-4 44h-18z" />
+                                <path d="M278 39c2-8 14-8 16 0" />
+                                <path d="M282 83h8" />
+                                <path d="M284 49v24M290 49v24" />
+                            </g>
+                            <g class="profile-card__stars">
+                                <path d="M112 48l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" />
+                                <path d="M242 51l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" />
+                                <path d="M325 122l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" />
+                                <path d="M35 128l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" />
+                            </g>
+                            <path class="profile-card__bottom-wave" d="M34 220c35-20 68-20 102 0 32 18 62 18 92 0 34-20 66-20 98 0" />
+                        </svg>
                     </div>
                     <div class="profile-card__body">
                         <span class="eyebrow eyebrow--soft">Ananda Tercinta</span>
@@ -105,7 +146,7 @@
                 <div class="detail-card reveal">
                     <div class="detail-card__head">
                         <span class="eyebrow eyebrow--soft">Detail Acara</span>
-                        <h2>Prosesi Khitan &amp; Doa Bersama</h2>
+                        <h2 id="event-title">Prosesi Khitan &amp; Doa Bersama</h2>
                     </div>
 
                     <div class="detail-grid">
@@ -115,7 +156,7 @@
                             </div>
                             <div>
                                 <span class="detail-item__label">Hari &amp; Waktu</span>
-                                <p>Menyesuaikan undangan keluarga<br>dan diinformasikan kembali</p>
+                                <p id="event-schedule">Minggu, 14 Juni 2026<br>10.00 - 14.00 WITA</p>
                             </div>
                         </div>
 
@@ -125,7 +166,7 @@
                             </div>
                             <div>
                                 <span class="detail-item__label">Lokasi</span>
-                                <p>Jl. Gerilya Gg. Masjid Blok B2. No.41 RT. 39<br>Sungai Pinang Dalam</p>
+                                <p id="event-location">Jl. Gerilya Gg. Masjid Blok B2 No.39 RT.48<br>Sungai Pinang Dalam</p>
                             </div>
                         </div>
                     </div>
@@ -162,7 +203,7 @@
                     <h2>Atas doa dan kehadirannya.</h2>
                     <p>Semoga setiap langkah Arsen selalu berada dalam lindungan Allah SWT dan momen ini menjadi awal yang baik, tenang, serta penuh keberkahan bagi keluarga.</p>
                     <div class="closing-divider"></div>
-                    <p class="closing-address">Jl. Gerilya Gg. Masjid Blok B2. No.41 RT. 39<br>Sungai Pinang Dalam</p>
+                    <p class="closing-address" id="closing-address">Jl. Gerilya Gg. Masjid Blok B2 No.39 RT.48<br>Sungai Pinang Dalam</p>
                 </div>
             </div>
         </section>
